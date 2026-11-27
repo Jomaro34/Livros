@@ -1,0 +1,278 @@
+```html
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jomaro Cabrela — Livros</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png?v=2" sizes="32x32">
+
+  <!-- CSS original -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Contador de visitas -->
+  <script src="https://cdn.counter.dev/script.js"
+          data-id="e7a29e89-effa-49c1-8723-d4f954930e9a"
+          data-utcoffset="1"></script>
+
+  <style>
+    /* Logo */
+    header .logo {
+      max-width: 450px;
+      width: 100%;
+      height: auto;
+    }
+
+    /* Título LIVROS */
+    .livros-titulo {
+      text-align: center;
+      font-size: 2.5em;
+      font-weight: bold;
+      margin: 35px 0;
+    }
+
+    /* Grelha dos nove livros */
+    .livros {
+      display: grid;
+      grid-template-columns: repeat(3, 3cm);
+      justify-content: center;
+      gap: 35px 45px;
+      margin: 30px auto 50px;
+      padding: 0 10px;
+    }
+
+    /* Cada livro */
+    .livro {
+      width: 3cm;
+      text-align: center;
+      position: relative;
+    }
+
+    /* Imagem do livro: tamanho normal */
+    .livro img {
+      display: block;
+      width: 3cm;
+      height: 3cm;
+      object-fit: contain;
+      margin: 0 auto 10px;
+      transition: transform 0.3s ease;
+      transform-origin: center center;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Ampliação da imagem para 5 x 5 cm */
+    .livro a:first-child:hover img {
+      transform: scale(1.6667);
+      z-index: 100;
+    }
+
+    /* Nome do livro */
+    .livro a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .livro a:hover {
+      text-decoration: underline;
+    }
+
+    .livro h3 {
+      font-size: 0.9em;
+      font-weight: normal;
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    /* Adaptação a ecrãs pequenos */
+    @media (max-width: 400px) {
+      .livros {
+        column-gap: 20px;
+        row-gap: 30px;
+      }
+
+      .livros-titulo {
+        font-size: 2em;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- PARTE SUPERIOR -->
+  <header>
+    <h1></h1>
+    <a href="https://jomaro34.github.io/Jomaro-Cabrela/">
+  <img src="JomaroCabrelaNome.jpg"
+       alt="Nome Jomaro Cabrela"
+       class="logo">
+</a>
+  </header>
+
+  <main>
+
+    <!-- Biografia -->
+    <section class="bio">
+      <p>
+        Artista, autodidacta, natural de Cinfães - Portugal,
+        nascido a 19 de Janeiro de 1960.<br>
+        Expõe desde 1982. Actualmente reside em Rio Tinto - Portugal.
+      </p>
+    </section>
+
+    <!-- TÍTULO LIVROS -->
+    <h2 class="livros-titulo">LIVROS</h2>
+
+    <!-- GRELHA DOS NOVE LIVROS -->
+    <section class="livros">
+
+      <!-- LIVRO 1 -->
+      <div class="livro">
+        <a href="https://jomaro34.github.io/Dicionario_Cinfaes_PDF/">
+          <img src="DicionariodeCinfaes.png"
+               alt="Dicionário de Cinfães">
+        </a>
+        <a href="https://jomaro34.github.io/dicionario-cinfaes/">
+          <h3>Dicionário de Cinfães</h3>
+        </a>
+      </div>
+
+      <!-- LIVRO 2 -->
+      <div class="livro">
+        <a href="https://jomaro34.github.io/Proverbios_Ditados/">
+          <img src="DitadoPopularesProverbios.png" alt="Livro 2">
+        </a>
+        <a href="https://jomaro34.github.io/Proverbios-Ditados/">
+          <h3>Ditados Populares e Provérbios</h3>
+        </a>
+      </div>
+
+      <!-- LIVRO 3 -->
+      <div class="livro">
+        <a href="https://jomaro34.github.io/Seres_Imaginarios_Imaginary_Beings/">
+          <img src="SeresImaginarios.png" alt="Livro 3">
+        </a>
+        <a href="https://jomaro34.github.io/Seres_imaginarios_Dicionario_Online/">
+          <h3>Seres Imaginários</h3>
+        </a>
+      </div>
+
+      <!-- LIVRO 4 -->
+      <div class="livro">
+        <a href="https://jomaro34.github.io/Poesia/">
+          <img src="OMeuDesassossego.png" alt="Livro 4">
+        </a>
+        <a href="https://jomaro34.github.io/Poesia/">
+          <h3>O meu desassossego</h3>
+        </a>
+      </div>
+
+      <!-- LIVRO 5 -->
+      <div class="livro">
+        <a href="https://jomaro34.github.io/Bone_Vermelho/">
+          <img src="Bone_Vermelho.png" alt="Livro 5">
+        </a>
+        <a href="https://jomaro34.github.io/Bone_Vermelho/">
+          <h3>Boné Vermelho/h3>
+        </a>
+      </div>
+
+
+    </section>
+  </main>
+
+  <!-- PARTE INFERIOR: FOTOGRAFIA E CRÉDITOS -->
+  <p style="text-align: center;">
+    <a href="https://jomaro34.github.io/Jomaro-Cabrela-Autobiografia/">
+      <img src="Eu.jpg" alt="" width="80" height="110">
+    </a>
+  </p>
+
+  <p style="text-align: center;">
+    <a href="https://jomaro34.github.io/Jomaro-Cabrela/">
+      &copy; Jomaro Cabrela / José Rodrigues
+    </a>
+  </p>
+
+  <!-- REDES SOCIAIS -->
+  <table style="height: 18px; margin-left: auto; margin-right: auto;"
+         width="300">
+    <tbody>
+      <tr>
+        <td style="width: 88px; text-align: center;">
+          <a href="https://www.facebook.com/jomaro.cabrela/">
+            <img src="FaceBook.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="https://www.facebook.com/jomarocabrelaarte/">
+            <img src="FaceBook.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="https://www.instagram.com/jomarocabrela/">
+            <img src="Instagram.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="https://pt.pinterest.com/jcabrela/">
+            <img src="Pinterest.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="https://www.youtube.com/@jomarocabrela">
+            <img src="OriginalSongsRS.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="https://x.com/JCabrela">
+            <img src="X.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="https://jomarocabrela-art.blogspot.com/">
+            <img src="blogspot.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="https://jomaro34.github.io/Dicionario_Rimas/">
+            <img src="Rimas.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="https://jomaro34.github.io/Colectanea-Proverbios-Ditados-Expressoes-Populares/">
+            <img src="ColectaneaProverbios.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+
+        <td style="width: 88px; text-align: center;">
+          <a href="mailto:jomarocabrela@gmail.com">
+            <img src="Mail_Branco.jpg" alt="" width="30" height="30">
+          </a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p>
+      Todos os textos apresentados estão escritos em português europeu,
+      respeitando a grafia anterior ao Acordo Ortográfico de 1990.
+    </p>
+  </footer>
+
+</body>
+</html>
+```
